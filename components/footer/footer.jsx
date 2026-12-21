@@ -96,7 +96,7 @@ export default function Footer() {
             <p className="credits mt-2">
               Made by:{" "}
               <a
-                href="https://www.fmwebagency.it/"
+                href="https://fmerighi.it/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.privacyLink}
